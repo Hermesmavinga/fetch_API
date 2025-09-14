@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Mavinga",
+      "email": "mavinga@example.com",
+      "role": "admin",
+      "active": true
+    },
+    {
+      "id": "2",
+      "name": "Grace",
+      "email": "grace@example.com",
+      "role": "gestionnaire",
+      "active": true
+    },
+    {
+      "id": "3",
+      "name": "Jean",
+      "email": "jean@example.com",
+      "role": "viewer",
+      "active": false
+    },
+    {
+      "id": "4",
+      "name": "Fatou",
+      "email": "fatou@example.com",
+      "role": "editor",
+      "active": true
+    }
+  ]
+}
